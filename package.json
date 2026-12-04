@@ -1,6 +1,6 @@
 {
   "name": "reefnova",
-  "version": "1.18.3",
+  "version": "1.18.4",
   "private": true,
   "description": "ReefNova - gestione acquario marino",
   "dependencies": {
